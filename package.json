@@ -1,0 +1,61 @@
+{
+  "name": "highcharts-fills",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SVG fill patterns for Highcharts series — hatching, dots, crosshatch and shapes.",
+  "keywords": ["highcharts", "fills", "patterns", "svg", "charts"],
+  "author": "Alexis Hope",
+  "license": "MIT",
+
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "sideEffects": false,
+
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./lines": {
+      "import": "./dist/lines.js",
+      "types": "./dist/lines.d.ts"
+    },
+    "./dots": {
+      "import": "./dist/dots.js",
+      "types": "./dist/dots.d.ts"
+    },
+    "./crosshatch": {
+      "import": "./dist/crosshatch.js",
+      "types": "./dist/crosshatch.d.ts"
+    },
+    "./shapes": {
+      "import": "./dist/shapes.js",
+      "types": "./dist/shapes.d.ts"
+    }
+  },
+
+  "files": ["dist", "README.md"],
+
+  "scripts": {
+    "dev": "vite",
+    "build": "node build.mjs",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6008",
+    "build-storybook": "storybook build"
+  },
+
+  "devDependencies": {
+    "@chromatic-com/storybook": "4.1.2",
+    "@storybook/addon-a11y": "10.0.5",
+    "@storybook/addon-docs": "10.0.5",
+    "@storybook/react-vite": "10.0.5",
+    "highcharts": "^12.3.0",
+    "highcharts-react-official": "^3.2.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "storybook": "10.0.5",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.0"
+  }
+}

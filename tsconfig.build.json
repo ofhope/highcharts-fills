@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": true,
+    "declarationMap": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "src/register.ts",
+    "src/index.ts",
+    "src/lines.ts",
+    "src/dots.ts",
+    "src/crosshatch.ts",
+    "src/shapes.ts",
+    "src/fills/**/*.ts"
+  ],
+  "exclude": ["src/stories"]
+}
